@@ -75,7 +75,13 @@ npm run dev               # Start the Vite dev server on port 5173
 
 ---
 
-## 🤝 The Team
+## 🤝 The Team: **Algo_Storm**
+
+- **Syed Afzal Hussain** - Lead Developer (Frontend & Backend)
+- **Shayan Siddique** - Backend Support & Database Management
+- **Zayana Khan** - Documentation & QA
+- **Umra Sayeed** - Documentation & QA
+
 Built with Passion for the **Smart Campus Hackathon 2026**.
 
 **HostelHub** - *Redefining University Living.*
